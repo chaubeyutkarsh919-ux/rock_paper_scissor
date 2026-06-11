@@ -33,6 +33,5 @@ def get_choices():
             print("Computer wins!")
     return choices     
 choices = get_choices()
-print("line 3")
 print(choices)
 
